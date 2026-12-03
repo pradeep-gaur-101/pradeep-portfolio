@@ -5,11 +5,6 @@
   color: #172033;
 }
 
-.portfolio h1{
-  font-size: 48px;
-  margin-bottom: 100px;
-}
-
 
 /* Navbar */
 
@@ -152,4 +147,43 @@ margin-bottom: 30px;
 .btn-secondary:hover{
   background-color:#172033;
   color:#ffffff;
+}
+
+
+
+/* About Section */
+.about{
+  padding: 100px 0;
+  border-top: 1px solid #e5e2dc;
+}
+
+.about-content{
+  max-width: 750px;
+}
+
+/* Section Title */
+.section-title{
+  color:#f08a4b;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+}
+
+/* About Heading  */
+
+.about h2{
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+/* About Description  */
+
+.about-description{
+  max-width: 700px;
+  color: #626b7a;
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 16px;
 }
